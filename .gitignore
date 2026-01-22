@@ -1,0 +1,22 @@
+# --- Dependências (NUNCA suba isso) ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- Arquivos de Sistema Operacional (Lixo) ---
+.DS_Store
+Thumbs.db
+.vscode/
+
+# --- SEGURANÇA INDUSTRIAL (BLINDAGEM) ---
+# 1. Ignorar TODOS os arquivos de dados binários/texto da máquina
+data/samples/*.anz
+data/samples/*.bin
+data/samples/*.dat
+
+# 2. EXCEÇÃO: Permitir APENAS o arquivo de demonstração (Dummy)
+# O ponto de exclamação (!) significa "Não ignore este aqui"
+!data/samples/demo_portfolio.anz
+
+# --- Variáveis de Ambiente (Se tiver no futuro) ---
+.env
